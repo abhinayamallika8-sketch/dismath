@@ -1,0 +1,6 @@
+streamlit>=1.52.0
+networkx>=3.2
+pandas>=2.0
+numpy>=1.26
+plotly>=5.24
+pydeck>=0.9
